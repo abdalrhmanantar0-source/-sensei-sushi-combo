@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090909" />
+  <meta name="description" content="Build your own Sensei Sushi combo." />
+  <title>Build Your Own Combo | Sensei Sushi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topline">SENSEI SUSHI <span>•</span> FRESHLY PREPARED, MADE YOUR WAY</div>
+  <header class="hero">
+    <nav><a class="brand" href="#top">SENSEI<span>SUSHI</span></a><a class="menu-link" href="#builder">BUILD YOUR COMBO <b>↘</b></a></nav>
+    <div class="hero-copy" id="top">
+      <p class="eyebrow">YOUR COMBO. YOUR RULES.</p>
+      <h1>BUILD YOUR<br><em>OWN COMBO.</em></h1>
+      <p class="hero-sub">Choose your size. Pick your favourites. We’ll take care of the rest.</p>
+      <a class="red-btn" href="#builder">START BUILDING <span>→</span></a>
+    </div>
+    <div class="hero-stamp">鮨<br><small>THE SENSEI WAY</small></div>
+  </header>
+
+  <main id="builder">
+    <section class="section-head"><div><p class="eyebrow">01 / CHOOSE YOUR SIZE</p><h2>THE COMBO<br><em>BUILDER</em></h2></div><p class="section-note">Every selection adds 5 pieces.<br>Choose one item from each row.</p></section>
+    <div class="combo-options" id="comboOptions">
+      <button class="combo-card active" data-combo="15"><span class="combo-number">15</span><span class="combo-unit">PIECES</span><strong>COMBO 15</strong><small>3 selections · 15 pieces</small><b>370 EGP</b></button>
+      <button class="combo-card" data-combo="25"><span class="combo-number">25</span><span class="combo-unit">PIECES</span><strong>COMBO 25</strong><small>5 selections · 25 pieces</small><b>690 EGP</b></button>
+      <button class="combo-card" data-combo="45"><span class="combo-number">45</span><span class="combo-unit">PIECES</span><strong>COMBO 45</strong><small>9 selections · 45 pieces</small><b>1,250 EGP</b></button>
+    </div>
+
+    <div class="progress-wrap"><div><span id="progressLabel">0 OF 3 SELECTED</span><span id="progressPieces">0 / 15 PIECES</span></div><div class="progress-track"><i id="progressBar"></i></div></div>
+    <div id="selectionGroups"></div>
+
+    <section class="checkout" id="checkout">
+      <div class="checkout-title"><p class="eyebrow">02 / YOUR ORDER</p><h2>READY TO<br><em>CHECK OUT?</em></h2></div>
+      <div class="order-summary"><div><span>YOUR COMBO</span><strong id="summaryCombo">COMBO 15</strong></div><div><span>SELECTED PIECES</span><strong id="summaryPieces">0 / 15</strong></div><div class="total"><span>TOTAL</span><strong id="summaryTotal">370 EGP</strong></div></div>
+      <form id="orderForm">
+        <div class="form-grid"><label>YOUR NAME<input name="name" required placeholder="Full name" /></label><label>PHONE NUMBER<input name="phone" required type="tel" placeholder="01XXXXXXXXX" /></label><label class="wide">DELIVERY ADDRESS<input name="address" required placeholder="Area, street, building, floor" /></label><label class="wide">NOTES <small>(OPTIONAL)</small><textarea name="notes" rows="3" placeholder="Any special instructions?"></textarea></label></div>
+        <button class="submit-btn" type="submit">SUBMIT ORDER <span>→</span></button>
+        <p class="form-message" id="formMessage">Order submission will be enabled after the restaurant connects its order database.</p>
+      </form>
+    </section>
+  </main>
+  <footer><a class="brand" href="#top">SENSEI<span>SUSHI</span></a><p>CRAFTED WITH CARE. SERVED WITH CHARACTER.</p><small>© SENSEI SUSHI</small></footer>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
